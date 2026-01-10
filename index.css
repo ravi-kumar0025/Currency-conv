@@ -1,0 +1,77 @@
+*{
+    margin:0;
+    padding:0;
+}
+#view{
+    background-color: #7babd2;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#cc{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f07d7d;
+    width:30%;
+    padding:10px;
+    border-radius: 10px;
+    gap:10px;
+}
+#main{
+    display: flex;
+    background-color: #fff;
+    width:80%;
+    gap:5px;
+    padding: 5px;
+    border-radius:8px;
+    justify-content: space-around;
+}
+@media (max-width:750px){
+    #main{
+        flex-direction: column;
+    }
+}
+#from,#to{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* background-color: #cb7c7c; */
+}
+#from select, #to select{
+    height:fit-content;
+    padding:1px;
+    width:fit-content
+}
+#icon{
+    width:40px;
+    height:40px;
+    align-self: center;
+}
+
+#controls{
+    display: flex;
+    flex-direction: column;
+    background-color: #ced266;
+    align-items: center;
+    justify-content: center;
+    gap:5px;
+    width:60%;
+    margin-top: 10px 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+#btn{
+    width:fit-content;
+    padding: 2px;
+    border-radius: 5px;
+}
+#in{
+    width:75%;
+    border-radius: 5px;
+    padding: 3px;
+}
