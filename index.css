@@ -31,6 +31,11 @@
     justify-content: space-around;
 }
 @media (max-width:750px){
+    #cc{
+        width:60%;
+    }
+}
+@media (max-width:525px){
     #main{
         flex-direction: column;
     }
